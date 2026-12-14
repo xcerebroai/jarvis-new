@@ -104,7 +104,7 @@ export const termsAndConditions: LegalDocument = {
       title: "Services and purchases",
       paragraphs: [
         "Jarvis CRM subscriptions include the plan and billing interval shown at checkout. xCerebro AI Agents, Lead Scraper, Custom Builds, private onboarding, communications usage, integrations, and third-party services may be purchased or priced separately unless the checkout page or a written agreement expressly includes them.",
-        "You are responsible for reviewing the final price, billing frequency, included features, usage charges, scope, and any written order or statement of work before purchasing. A signed order or statement of work may add terms for a specific service and controls for that service if it conflicts with these general terms.",
+        "Review the price, payment schedule, scope, and refund policy before purchasing. Jarvis purchase agreements incorporate these Terms and Conditions, including the refund policy. A signed agreement may specify the services, pricing, and payment schedule for a particular purchase.",
       ],
     },
     {
@@ -133,8 +133,8 @@ export const termsAndConditions: LegalDocument = {
       id: "refunds-cancellation",
       title: "No refunds and cancellation",
       paragraphs: [
-        "All purchases, subscription charges, usage charges, onboarding fees, and service payments made to Jarvis are final and non-refundable. By purchasing, clients agree that there are no refunds under any circumstances, except where a refund is required by applicable law.",
-        "This no-refund policy applies regardless of usage, satisfaction, implementation status, appointment attendance, account activity, or whether the client chooses to stop using the service during a paid billing period.",
+        "All Jarvis purchases are final and non-refundable, including one-time payments, deposits, installments, subscriptions, renewals, usage charges, onboarding, software, digital products, and custom services.",
+        "This policy applies before and after delivery, activation, or implementation, whether you purchase online, through a payment link, or by invoice.",
         `AI Cheat Codes and Real Estate Cheat Codes: ${communityMembershipPolicy}`,
         "You may cancel a recurring Jarvis subscription at any time through the subscription management options available in your account or through the cancellation method provided with your purchase. Cancellation stops future renewals and does not refund or credit any amount already paid.",
         "After cancellation, access continues until the end of the current paid billing period unless access is suspended earlier for a violation, security risk, payment reversal, or another reason permitted by these terms. After the paid period ends, the account may be deactivated and access to software, data, and related services may end.",
