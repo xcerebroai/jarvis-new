@@ -225,13 +225,13 @@ function CatalogHeading({
 
 function ContactLink({ label = "Discuss your scope" }: { label?: string }) {
   return (
-    <a
-      href={quentinContactUrl}
+    <Link
+      href="/contact/#book-call"
       className="inline-flex min-h-11 items-center gap-3 text-sm font-medium text-cobalt-400 underline-offset-4 hover:text-paper hover:underline"
     >
       {label}
       <ArrowRightIcon aria-hidden className="size-4 shrink-0" />
-    </a>
+    </Link>
   );
 }
 
